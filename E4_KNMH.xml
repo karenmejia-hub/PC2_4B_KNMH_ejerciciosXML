@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Karen Noemy Mejía Hernández | Clave: 9 | Sección: B | Iniciales: KNMH -->
+<triangulos>
+    <!-- Título del ejercicio -->
+    <titulo>Ejercicio de triángulos - KNMH</titulo>
+
+    <!-- Triángulos del ejericicio -->
+    <triangulo base="7" altura="5"/>
+       <!-- Triángulos del ejericicio -->
+    <triangulo base="2" altura="6"/>
+       <!-- Triángulos del ejericicio -->
+    <triangulo base="3" altura="3"/>
+
+    <!-- Siete triángulos agregados -->
+    <triangulo base="4" altura="8"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="5" altura="4"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="6" altura="9"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="8" altura="7"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="10" altura="6"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="12" altura="5"/>
+        <!-- Siete triángulos agregados -->
+    <triangulo base="9" altura="11"/>
+        <!-- Siete triángulos agregados -->
+</triangulos>

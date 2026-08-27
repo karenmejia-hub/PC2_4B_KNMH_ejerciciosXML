@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Alumna: Karen Noemy Mejía Hernández | Clave: 9 | Sección: B | Iniciales: KNMH -->
+<vehiculos>
+    <!-- Título del ejercicio -->
+    <titulo>Ejercicio de vehículos - KNMH</titulo>
+
+    <!-- Vehículos terrestres -->
+    <terrestres>
+        <vehiculo>bicicleta</vehiculo>
+        <vehiculo>coche</vehiculo>
+        <vehiculo>tractor</vehiculo>
+
+        <!-- Vehículos agregados -->
+        <vehiculo>motocicleta</vehiculo>
+        <vehiculo>autobús</vehiculo>
+    </terrestres>
+
+    <!-- Vehículos acuáticos -->
+    <acuaticos>
+        <vehiculo>canoa</vehiculo>
+
+        <!-- Vehículo agregado -->
+        <vehiculo>lancha</vehiculo>
+    </acuaticos>
+
+    <!-- Vehículos aéreos -->
+    <aereos>
+        <vehiculo>avioneta</vehiculo>
+        <vehiculo>helicóptero</vehiculo>
+
+        <!-- Vehículo agregado -->
+        <vehiculo>dron</vehiculo>
+    </aereos>
+</vehiculos>

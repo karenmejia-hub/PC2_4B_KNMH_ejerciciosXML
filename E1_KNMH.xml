@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Karen Noemy Mejía Hernández | Clave: 9 | Sección: B |  KNMH 
+<frutas>
+    <!-- Título del ejercicio -->
+    <titulo>Ejercicio de frutas - KNMH</titulo>
+
+    <!-- Frutas que ya aparecían en el ejercicio -->
+    <fruta>
+        <nombre>cereza</nombre>
+    </fruta>
+    <fruta>
+        <nombre>naranja</nombre>
+    </fruta>
+
+    <!-- Ocho frutas agregadas -->
+    <fruta>
+        <nombre>manzana</nombre>
+    </fruta>
+    <fruta>
+        <nombre>pera</nombre>
+    </fruta>
+    <fruta>
+        <nombre>uva</nombre>
+    </fruta>
+    <fruta>
+        <nombre>sandía</nombre>
+    </fruta>
+    <fruta>
+        <nombre>melón</nombre>
+    </fruta>
+    <fruta>
+        <nombre>piña</nombre>
+    </fruta>
+    <fruta>
+        <nombre>mango</nombre>
+    </fruta>
+    <fruta>
+        <nombre>fresa</nombre>
+    </fruta>
+</frutas>

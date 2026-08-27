@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Karen Noemy Mejía Hernández | Clave: 9 | Sección: B -->
+<pedido fecha="2011-09-15" prioridad="urgente">
+    <!-- Título del ejercicio -->
+    <titulo>Pedido de herramientas para jardinería - KNMH</titulo>
+
+    <!-- Datos del cliente -->
+    <cliente>
+        <nombre>Roberto</nombre>
+        <apellidos>Movilla</apellidos>
+    </cliente>
+
+    <!-- Dirección donde se entregará la cortadora -->
+    <direccionEnvio>
+        <calle>Plaza de la Duquesa</calle>
+        <numero>12</numero>
+        <ciudad>Albacete</ciudad>
+        <codigoPostal>05020</codigoPostal>
+    </direccionEnvio>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>Karen Noemy Mejía Hernández</receptor>
+
+    <!-- Dirección indicada para el pago -->
+    <direccionFacturacion>
+        <calle>General Ricardos</calle>
+        <numero>56</numero>
+        <ciudad>Madrid</ciudad>
+        <codigoPostal>28055</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Herramientas solicitadas -->
+    <productos>
+        <producto codigo="872-AA" cantidad="1">
+            <nombre>Cortadora de césped eléctrica</nombre>
+            <precio moneda="EUR">148.95</precio>
+        </producto>
+
+        <producto codigo="926-FH" cantidad="3">
+            <nombre>Podadora para setos</nombre>
+            <precio moneda="EUR">7.98</precio>
+        </producto>
+    </productos>
+
+    <!-- Nota del cliente -->
+    <observaciones>El pedido es urgente porque el césped está muy alto.</observaciones>
+</pedido>

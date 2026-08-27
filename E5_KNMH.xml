@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Karen Noemy Mejía Hernández | Clave: 9 | Sección: B | Iniciales: KNMH -->
+<numeros>
+
+    <titulo>Ejercicio de números - KNMH</titulo>
+
+    <!-- Números corregidos del ejercicio -->
+    <numero valor="1">
+        <letras>uno</letras>
+    </numero>
+  <!-- Números corregidos del ejercicio -->
+    <numero valor="2">
+        <letras>dos</letras>
+    </numero>
+  <!-- Números corregidos del ejercicio -->
+    <numero valor="6">
+        <letras>seis</letras>
+    </numero>
+
+    <!-- El cuarto número corresponde a la clave de la alumna -->
+    <numero valor="9">
+        <letras>nueve</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="3">
+        <letras>tres</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="4">
+        <letras>cuatro</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="5">
+        <letras>cinco</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="7">
+        <letras>siete</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="8">
+        <letras>ocho</letras>
+    </numero>
+
+    <!-- Números agregados para completar el ejercicio -->
+    <numero valor="10">
+        <letras>diez</letras>
+    </numero>
+</numeros>

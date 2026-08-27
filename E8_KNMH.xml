@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Karen Noemy Mejía Hernández | Clave: 9 | Sección: B -->
+<pedido fecha="2026-03-12">
+    <!-- Título del ejercicio -->
+    <titulo>Pedido en una ferretería - KNMH</titulo>
+
+    <!-- Datos del cliente -->
+    <cliente>
+        <nombre>José Antonio</nombre>
+        <apellidos>García Soto</apellidos>
+    </cliente>
+
+    <!-- Dirección de entrega -->
+    <direccionEnvio>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+    </direccionEnvio>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>Karen Noemy Mejía Hernández</receptor>
+
+    <!-- Dirección para la factura -->
+    <direccionFacturacion>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Productos solicitados -->
+    <productos>
+        <producto codigo="CEM-425" cantidad="5">
+            <nombre>Cemento</nombre>
+            <peso unidad="kg">42.5</peso>
+            <precio moneda="GTQ">82.50</precio>
+        </producto>
+
+        <producto codigo="PVC-050" cantidad="10">
+            <nombre>Tubo PVC</nombre>
+            <diametro unidad="pulgadas">0.5</diametro>
+            <precio moneda="GTQ">18.90</precio>
+        </producto>
+
+        <producto codigo="TAL-E500" cantidad="1">
+            <nombre>Taladro eléctrico</nombre>
+            <potencia unidad="W">500</potencia>
+            <alimentacion>eléctrica</alimentacion>
+            <precio moneda="GTQ">650.00</precio>
+        </producto>
+    </productos>
+
+    <!-- Nota del cliente -->
+    <observaciones>No desea un taladro inalámbrico. Necesita el pedido para el próximo sábado.</observaciones>
+</pedido>

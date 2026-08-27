@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Karen Noemy Mejía Hernández | Clave: 9 | Sección: B -->
+<pedido fecha="2026-07-18">
+    <!-- Título del ejercicio -->
+    <titulo>Pedido de electrodomésticos - KNMH</titulo>
+
+    <!-- Datos del cliente -->
+    <cliente>
+        <nombre>Ricardo</nombre>
+        <apellidos>Morales Díaz</apellidos>
+    </cliente>
+
+    <!-- Dirección de entrega -->
+    <direccionEnvio>
+        <calle>3a Avenida</calle>
+        <numero>7-55</numero>
+        <zona>2</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+    </direccionEnvio>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>Karen Noemy Mejía Hernández</receptor>
+
+    <!-- Dirección para la factura -->
+    <direccionFacturacion>
+        <calle>8a Calle</calle>
+        <numero>10-22</numero>
+        <zona>1</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Electrodomésticos solicitados -->
+    <productos>
+        <producto codigo="REF-140G" cantidad="1">
+            <nombre>Refrigeradora</nombre>
+            <capacidad unidad="pies_cubicos">14</capacidad>
+            <color>gris</color>
+            <precio moneda="GTQ">4850.00</precio>
+        </producto>
+
+        <producto codigo="MIC-1000" cantidad="1">
+            <nombre>Horno microondas</nombre>
+            <potencia unidad="W">1000</potencia>
+            <color>negro</color>
+            <precio moneda="GTQ">950.00</precio>
+        </producto>
+    </productos>
+
+    <!-- Forma de entrega solicitada -->
+    <observaciones>Realizar la entrega durante la mañana.</observaciones>
+</pedido>

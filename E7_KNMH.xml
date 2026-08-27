@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Karen Noemy Mejía Hernández | Clave: 9 | Sección: B -->
+<pedido prioridad="urgente">
+    <!-- Título del ejercicio -->
+    <titulo>Pedido de libros escolares - KNMH</titulo>
+
+    <!-- Datos de la persona que hizo el pedido -->
+    <cliente>
+        <nombre>Ana Lucía</nombre>
+        <apellidos>Pérez Ramírez</apellidos>
+    </cliente>
+
+    <!-- Lugar de entrega -->
+    <direccionEnvio>
+        <calle>6a Avenida</calle>
+        <numero>14-30</numero>
+        <zona>1</zona>
+        <ciudad>Quetzaltenango</ciudad>
+        <codigoPostal>09001</codigoPostal>
+    </direccionEnvio>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>Karen Noemy Mejía Hernández</receptor>
+
+    <!-- La factura usará la misma dirección -->
+    <direccionFacturacion>
+        <calle>6a Avenida</calle>
+        <numero>14-30</numero>
+        <zona>1</zona>
+        <ciudad>Quetzaltenango</ciudad>
+        <codigoPostal>09001</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Libros solicitados -->
+    <productos>
+        <producto codigo="LIB-MAT-101" cantidad="3">
+            <nombre>Libro de Matemática de Primero Básico</nombre>
+            <editorial>Educación Moderna</editorial>
+            <precio moneda="GTQ">125.00</precio>
+        </producto>
+
+        <producto codigo="DIC-ESP-02" cantidad="2">
+            <nombre>Diccionario de Español</nombre>
+            <editorial>Lengua Viva</editorial>
+            <precio moneda="GTQ">85.75</precio>
+        </producto>
+    </productos>
+
+    <!-- Tipo de envío -->
+    <envio>Servicio exprés</envio>
+
+    <!-- Nota del pedido -->
+    <observaciones>Necesita los libros antes del inicio de clases.</observaciones>
+</pedido>

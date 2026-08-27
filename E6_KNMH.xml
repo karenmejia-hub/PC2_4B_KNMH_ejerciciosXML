@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Karen Noemy Mejía Hernández | Clave: 9 | Sección: B -->
+<pedido numero="PED-001" fecha="2026-08-20" prioridad="urgente">
+    <!-- Título del ejercicio -->
+    <titulo>Pedido de equipo de computación - KNMH</titulo>
+
+    <!-- Datos de la persona que hizo el pedido -->
+    <cliente>
+        <nombre>Carlos</nombre>
+        <apellidos>Méndez López</apellidos>
+    </cliente>
+
+    <!-- Lugar donde se entregará el pedido -->
+    <direccionEnvio>
+        <calle>Avenida Reforma</calle>
+        <numero>45</numero>
+        <zona>10</zona>
+        <ciudad>Ciudad de Guatemala</ciudad>
+        <codigoPostal>01010</codigoPostal>
+    </direccionEnvio>
+
+    <!-- Persona que recibirá el pedido -->
+    <receptor>Karen Noemy Mejía Hernández</receptor>
+
+    <!-- Dirección que se utilizará en la factura -->
+    <direccionFacturacion>
+        <calle>12 Calle</calle>
+        <numero>8-25</numero>
+        <zona>7</zona>
+        <ciudad>Ciudad de Guatemala</ciudad>
+        <codigoPostal>01007</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Productos solicitados -->
+    <productos>
+        <producto codigo="LP-2450" cantidad="1">
+            <nombre>Computadora portátil</nombre>
+            <caracteristicas>
+                <memoriaRAM unidad="GB">16</memoriaRAM>
+                <almacenamiento tipo="SSD" unidad="GB">512</almacenamiento>
+            </caracteristicas>
+            <precio moneda="GTQ">6850.00</precio>
+        </producto>
+
+        <producto codigo="USB-064" cantidad="2">
+            <nombre>Memoria USB</nombre>
+            <capacidad unidad="GB">64</capacidad>
+            <precio moneda="GTQ">75.50</precio>
+        </producto>
+    </productos>
+
+    <!-- Nota indicada por el cliente -->
+    <observaciones>Necesita recibir el pedido lo antes posible porque comenzará un nuevo trabajo.</observaciones>
+</pedido>
